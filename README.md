@@ -191,6 +191,15 @@ Use this prompt as the agent's operating instructions. Follow the ReAct pattern 
 The following tools require human confirmation before execution:
 
 - `Salesforce_CreateContact`
+- `Salesforce_ConvertLead`
+- `Salesforce_CreateLead`
+- `Salesforce_CreateOpportunity`
+- `Salesforce_CreateTask`
+- `Salesforce_LogACall`
+- `Salesforce_UpdateLead`
+- `Salesforce_UpdateOpportunity`
+- `Salesforce_UpdateRecord`
+- `Salesforce_UpdateTask`
 
 
 ## Getting Started

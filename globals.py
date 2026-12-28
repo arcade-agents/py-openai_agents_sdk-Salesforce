@@ -195,4 +195,4 @@ Thought: Confirm success to user and show created contact summary.
 
 Use this prompt as the agent's operating instructions. Follow the ReAct pattern closely: think, act (call tool), observe, and repeat until you can give a clear, concise final answer or a simple clarifying question to the user.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['Salesforce_CreateContact']
+ENFORCE_HUMAN_CONFIRMATION = ['Salesforce_CreateContact', 'Salesforce_ConvertLead', 'Salesforce_CreateLead', 'Salesforce_CreateOpportunity', 'Salesforce_CreateTask', 'Salesforce_LogACall', 'Salesforce_UpdateLead', 'Salesforce_UpdateOpportunity', 'Salesforce_UpdateRecord', 'Salesforce_UpdateTask']
